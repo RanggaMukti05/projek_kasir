@@ -63,7 +63,7 @@
             </div>
             @empty
             <div class="col-12 text-center">
-                <div class="alert alert-info">Belum ada pesanan lunas hari ini.</div>
+                <div class="alert alert-info">Belum ada pesanan hari ini.</div>
             </div>
             @endforelse
         </div>

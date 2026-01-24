@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class pembayaran extends Model
 {
-protected $table = 'pembayaran'; // Pastikan nama tabel di DB sesuai (pembayaran / pemabayaran)
+protected $table = 'pembayaran'; 
     protected $primaryKey = 'no_pemabyaran';
 
     protected $fillable = [

@@ -29,12 +29,12 @@ class transaksi extends Model
 
     protected $casts = [
     'tanggal' => 'datetime',
-    'total'   => 'integer', // Karena (15,0) tidak punya desimal, integer lebih praktis
+    'total'   => 'integer', 
     ];
 
     public function pesananSelesai()
     {
-        // Parameter: (ModelTujuan, ForeignKeyTujuan, LocalKey)
+        
         return $this->hasOne(PesananSelesai::class, 'no_transaksi', 'no_transaksi');
     }
 }

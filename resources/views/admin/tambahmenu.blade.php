@@ -19,6 +19,10 @@
                             <i class="bi bi-arrow-left"></i> Kembali ke Data Produk
                         </a>
 
+                        <a href="/admin/dashboard" class="btn btn-primary mb-3">
+                            <i class="bi bi-arrow-left"></i> Cek Orderan Masuk
+                        </a>
+
                         @if ($errors->any())
                             <div class="alert alert-danger">
                                 <ul class="mb-0">
@@ -66,8 +70,8 @@
                             </div>
 
                             <div class="d-grid gap-2 d-md-flex justify-content-md-end">
-                                <button type="reset" class="btn btn-secondary">Reset</button>
-                                <button type="submit" class="btn btn-primary">
+                                <button type="reset" class="btn btn-danger">Reset</button>
+                                <button type="submit" class="btn btn-success">
                                     <i class="bi bi-save"></i> Simpan Produk
                                 </button>
                             </div>
