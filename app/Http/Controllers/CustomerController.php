@@ -1,14 +1,14 @@
 <?php
 
 namespace App\Http\Controllers;
-use App\Models\Menu;
+use App\Models\menu;
 use Illuminate\Http\Request;
 
 class CustomerController extends Controller
 {
     public function dashboard()
     {
-        $menu = Menu::all();
+        $menu = menu::all();
         return view('customer.dashboard', compact('menu'));
     }
 
