@@ -2,10 +2,10 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Transaksi;
-use App\Models\DetailTransaksi;
-use App\Models\Pembayaran;
-use App\Models\Menu;
+use App\Models\transaksi;
+use App\Models\detailtransaksi;
+use App\Models\pembayaran;
+use App\Models\menu;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Midtrans\Config;
