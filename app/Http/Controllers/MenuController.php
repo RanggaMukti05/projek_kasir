@@ -42,7 +42,7 @@ class MenuController extends Controller
             $path = null;
           }
         
-        Menu::create([
+        menu::create([
         'nama_menu' => $request->nama_menu,
         'harga'     => $request->harga,
         'jenis_menu'=> $request->jenis_menu,
