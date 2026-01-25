@@ -4,7 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
-class PesananSelesai extends Model
+class pesananselesai extends Model
 {
     
     protected $table = 'pesananselesai';
